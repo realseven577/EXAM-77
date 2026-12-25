@@ -1,0 +1,4 @@
+interface:
+  display_name: "开卷考试资料整理与反向检查"
+  short_description: "以教师课件为准整理开卷手册，从原始课件独立出题、试翻并查漏补缺"
+  default_prompt: "请用 $open-book-exam 按老师的全部课件整理可打印的开卷资料，保留原表述和符号，从原始课件独立出题并模拟纸质查找，拓展和删减先问我。"
